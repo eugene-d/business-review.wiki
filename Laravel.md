@@ -1,0 +1,1 @@
+[Laravel Live Templates for PhpStorm](https://github.com/koomai/phpstorm-laravel-live-templates/tree/develop)
