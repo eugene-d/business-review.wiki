@@ -5,3 +5,6 @@ Update app dependencies by:
 
 To import new branches run:
 ` php artisan branch:import "path/to/file.json"`
+
+For help about "branch:import" :
+`php artisan branch:import --help`
