@@ -2,3 +2,6 @@
 
 Update app dependencies by:
 ` php ../composer/composer.phar update`
+
+To import new branches run:
+` php artisan branch:import "path/to/file.json"`
